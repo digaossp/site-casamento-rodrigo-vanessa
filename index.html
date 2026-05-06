@@ -1,0 +1,1356 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Rodrigo & Vanessa</title>
+  <meta name="description" content="Site de casamento de Rodrigo & Vanessa" />
+  <meta property="og:title" content="Rodrigo & Vanessa" />
+  <meta property="og:description" content="Nosso casamento - 15 de Agosto de 2026 às 16:00h" />
+  <meta property="og:type" content="website" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#fffaf3" />
+
+  <style>
+    /* Skip link visibility for keyboard users */
+    .skip-link {
+      position: absolute;
+      left: 12px;
+      top: 12px;
+      background: #34271f;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      transform: translateY(-140%);
+      transition: transform 0.18s ease;
+      z-index: 120;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+    :root {
+      --bg: #fffaf3;
+      --bg-soft: #f7eddf;
+      --card: #ffffff;
+      --gold: #b48a2d;
+      --gold-soft: #e8c77d;
+      --brown: #5a3c2b;
+      --text: #34271f;
+      --muted: #6f5a4a;
+      --line: #eadfce;
+      --shadow: 0 20px 60px rgba(90, 60, 43, 0.13);
+      --radius: 32px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, var(--bg) 0%, #fffaf7 60%);
+      color: var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .serif {
+      font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+      font-style: normal;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .container {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+
+      padding: 0 12px;
+    }
+
+    .header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 60;
+      border-bottom: 1px solid rgba(234, 223, 206, 0.6);
+      background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,250,243,0.85));
+      backdrop-filter: blur(10px);
+      box-shadow: 0 6px 20px rgba(90,60,43,0.06);
+    }
+
+    .header-inner {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .monogram {
+      width: 52px;
+      height: 52px;
+      border-radius: 999px;
+      border: 2px solid var(--gold);
+      background: linear-gradient(180deg, #fff, #fff8f2);
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      box-shadow: 0 10px 30px rgba(90, 60, 43, 0.08);
+    }
+      .photo-card {
+        display: block;
+        position: relative;
+        overflow: hidden;
+        padding: 0;
+        transition: transform 0.28s ease, box-shadow 0.28s ease;
+      }
+
+      .photo-card:hover,
+      .photo-card:focus {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 44px rgba(90,60,43,0.08);
+        outline: none;
+      }
+
+      .photo-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .photo-card .photo-label {
+        position: absolute;
+        left: 16px;
+        bottom: 16px;
+        background: rgba(255,255,255,0.92);
+        border-radius: 14px;
+        padding: 10px 14px;
+        backdrop-filter: blur(6px);
+      }
+
+      .photo-card .photo-label strong {
+        color: var(--brown);
+      }
+
+      .photo-card .photo-label span {
+        display: block;
+        color: #806757;
+        margin-top: 4px;
+        font-size: 14px;
+      }
+
+      /* Focus outlines for keyboard accessibility */
+      a:focus,
+      button:focus,
+      input:focus,
+      select:focus,
+      textarea:focus,
+      .photo-card:focus {
+        box-shadow: 0 0 0 4px rgba(232,199,125,0.26);
+        border-radius: 12px;
+      }
+
+    .brand-title {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1;
+      color: var(--brown);
+    }
+
+    .brand-subtitle {
+      margin: 4px 0 0;
+      color: #9a7b4f;
+      font-size: 11px;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      color: #6e5643;
+      font-weight: 600;
+    }
+
+    .nav a:hover {
+      color: var(--gold);
+    }
+
+    .header-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      border-radius: 999px;
+      padding: 12px 20px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+      font-size: 15px;
+      line-height: 1;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(180deg,var(--gold),#a97821);
+      color: white;
+      box-shadow: 0 14px 30px rgba(180,138,45,0.18), inset 0 -6px 16px rgba(0,0,0,0.04);
+    }
+
+    .btn-primary:hover {
+      background: #9f7928;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.88);
+      color: #8b6c3a;
+      border: 1px solid rgba(216,182,109,0.9);
+      box-shadow: 0 6px 18px rgba(90,60,43,0.04);
+    }
+
+    .btn-dark {
+      background: var(--brown);
+      color: white;
+    }
+
+    .btn-light {
+      background: white;
+      color: var(--brown);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: white;
+      color: var(--brown);
+      cursor: pointer;
+    }
+
+    .mobile-menu {
+      display: none;
+      border-top: 1px solid var(--line);
+      padding: 16px 0 20px;
+    }
+
+    .mobile-menu a {
+      display: block;
+      padding: 10px 0;
+      color: #735943;
+      font-weight: 700;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 160px 0 88px;
+      background:
+        radial-gradient(circle at top left, rgba(243,221,174,0.7), transparent 34%),
+        radial-gradient(circle at bottom right, rgba(234,209,189,0.6), transparent 32%);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 460px;
+      height: 460px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.5);
+      filter: blur(55px);
+      top: 100px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .hero-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      align-items: center;
+      gap: 56px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid #dfc486;
+      background: rgba(255, 255, 255, 0.68);
+      padding: 10px 16px;
+      border-radius: 999px;
+      color: #9a742b;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      font-weight: 800;
+      box-shadow: 0 6px 16px rgba(90, 60, 43, 0.07);
+    }
+
+    h1 {
+      margin: 22px 0 0;
+      font-size: clamp(48px, 7vw, 96px);
+      line-height: 0.95;
+      color: var(--brown);
+      font-weight: 600;
+      text-wrap: balance;
+    }
+
+    h1 span {
+      display: block;
+      color: var(--gold);
+    }
+
+    .hero-text {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.8;
+      margin: 28px 0 0;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      max-width: 680px;
+      margin-top: 38px;
+    }
+
+    .count-item {
+      background: rgba(255, 255, 255, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      border-radius: 26px;
+      text-align: center;
+      padding: 20px 12px;
+      box-shadow: 0 8px 20px rgba(90, 60, 43, 0.06);
+    }
+
+    .count-value {
+      display: block;
+      color: var(--brown);
+      font-size: 32px;
+      font-weight: 800;
+    }
+
+    .count-label {
+      margin-top: 4px;
+      color: #9a7b4f;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+    }
+
+    .invite-card {
+      position: relative;
+      border-radius: 44px;
+      background: linear-gradient(180deg,#fffefb,#fffaf3);
+      border: 1px solid rgba(255,255,255,0.8);
+      padding: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .invite-card::before {
+      content: "";
+      position: absolute;
+      left: -26px;
+      top: -26px;
+      width: 112px;
+      height: 112px;
+      border-radius: 999px;
+      border: 1px solid #d8b66d;
+      z-index: -1;
+    }
+
+    .invite-card::after {
+      content: "";
+      position: absolute;
+      right: -24px;
+      bottom: -24px;
+      width: 138px;
+      height: 138px;
+      border-radius: 999px;
+      background: #f0d9aa;
+      filter: blur(20px);
+      z-index: -1;
+    }
+
+    .invite-inner {
+      min-height: 520px;
+      border-radius: 34px;
+      background: linear-gradient(135deg, #fbf3e6, #fffaf3 45%, #f0d9aa 70%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 42px;
+      gap: 8px;
+    }
+
+    .big-monogram {
+      width: 140px;
+      height: 140px;
+      border-radius: 999px;
+      border: 2px solid rgba(216,182,109,0.98);
+      background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,250,243,0.9));
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      font-size: 44px;
+      margin-bottom: 26px;
+      box-shadow: 0 12px 30px rgba(90,60,43,0.06);
+    }
+
+    .invite-label {
+      color: #9a742b;
+      text-transform: uppercase;
+      letter-spacing: 0.32em;
+      font-size: 13px;
+      margin: 0;
+    }
+
+    .invite-title {
+      color: var(--brown);
+      font-size: 52px;
+      line-height: 1.08;
+      font-weight: 500;
+      margin: 18px 0 0;
+    }
+
+    .divider {
+      width: 140px;
+      height: 1px;
+      background: #d8b66d;
+      margin: 32px auto;
+    }
+
+    .invite-text {
+      color: var(--muted);
+      line-height: 1.75;
+      max-width: 380px;
+      margin: 0;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    .section-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 44px;
+    }
+
+    .section-kicker {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.28em;
+      font-size: 13px;
+      font-weight: 800;
+      margin: 0;
+    }
+
+    .section-title {
+      color: var(--brown);
+      font-size: clamp(36px, 4.6vw, 56px);
+      line-height: 1.06;
+      font-weight: 700;
+      margin: 12px 0 0;
+    }
+
+    .content-card {
+      background: linear-gradient(180deg,#fff,#fffaf8);
+      border: 1px solid rgba(234,223,206,0.6);
+      border-radius: var(--radius);
+      padding: 36px;
+      box-shadow: 0 12px 34px rgba(90, 60, 43, 0.06);
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.85;
+      margin: 0;
+    }
+
+    .mini-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .mini-card {
+      background: #fff7ea;
+      border-radius: 24px;
+      padding: 22px;
+    }
+
+    .mini-card h3 {
+      margin: 14px 0 4px;
+      color: var(--brown);
+    }
+
+    .mini-card p {
+      margin: 0;
+      color: #806757;
+      font-size: 14px;
+    }
+
+    .details-section {
+      background: var(--bg-soft);
+    }
+
+    .center {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 46px;
+    }
+
+    .detail-card {
+      background: linear-gradient(180deg,#fff,#fffaf8);
+      border: 1px solid rgba(255,255,255,0.7);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: 0 14px 36px rgba(90, 60, 43, 0.06);
+    }
+
+    .icon-box {
+      width: 58px;
+      height: 58px;
+      border-radius: 18px;
+      background: #fff3d7;
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+    }
+
+    .detail-card h3 {
+      margin: 24px 0 0;
+      color: #9a7b4f;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+    }
+
+    .detail-card strong {
+      display: block;
+      margin-top: 12px;
+      color: var(--brown);
+      font-size: 23px;
+    }
+
+    .detail-card p {
+      color: var(--muted);
+      line-height: 1.65;
+      margin: 14px 0 0;
+    }
+
+    .center-button {
+      display: flex;
+      justify-content: center;
+      margin-top: 32px;
+    }
+
+    .gift-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 46px;
+    }
+
+    .gift-panel {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 40px;
+      padding: 24px;
+      box-shadow: 0 8px 26px rgba(90, 60, 43, 0.05);
+    }
+
+    .gift-inner {
+      background: #fff7ea;
+      border-radius: 32px;
+      padding: 34px;
+    }
+
+    .gift-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 18px;
+    }
+
+    .gift-head p {
+      color: #9a742b;
+      text-transform: uppercase;
+      letter-spacing: 0.26em;
+      font-size: 13px;
+      margin: 0;
+    }
+
+    .gift-head h3 {
+      margin: 12px 0 0;
+      font-size: 31px;
+      color: var(--brown);
+    }
+
+    .feature-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .feature {
+      background: white;
+      border-radius: 18px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .rsvp-section {
+      background: var(--brown);
+      color: white;
+    }
+
+    .rsvp-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 46px;
+    }
+
+    .rsvp-section .section-title,
+    .rsvp-section .lead {
+      color: white;
+    }
+
+    .rsvp-section .lead {
+      opacity: 0.76;
+    }
+
+    .form-card {
+      background: rgba(255,255,255,0.10);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 32px;
+      padding: 26px;
+      backdrop-filter: blur(10px);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    label span {
+      display: block;
+      color: rgba(255,255,255,0.82);
+      font-size: 14px;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .full {
+      grid-column: 1 / -1;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 18px;
+      background: white;
+      color: var(--text);
+      padding: 15px 16px;
+      outline: none;
+      font: inherit;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 112px;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      box-shadow: 0 0 0 3px rgba(232, 199, 125, 0.45);
+    }
+
+    .form-note {
+      text-align: center;
+      color: rgba(255,255,255,0.62);
+      font-size: 14px;
+      margin: 14px 0 0;
+      line-height: 1.5;
+    }
+
+    .gallery-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 26px;
+    }
+
+    .gallery-head p:last-child {
+      max-width: 560px;
+      color: var(--muted);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .photos {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 40px;
+    }
+
+    .photo-card {
+      min-height: 280px;
+      border-radius: 32px;
+      border: 1px solid rgba(234,223,206,0.6);
+      background: linear-gradient(135deg, #fff8ef, #fffaf3 48%, #f5e0b0);
+      display: flex;
+      align-items: flex-end;
+      padding: 22px;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .photo-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 44px rgba(90,60,43,0.08);
+    }
+
+    .photo-card:nth-child(2) {
+      margin-top: 38px;
+    }
+
+    .photo-card:nth-child(3) {
+      margin-top: 16px;
+    }
+
+    .photo-label {
+      background: rgba(255,255,255,0.76);
+      border-radius: 18px;
+      padding: 13px 16px;
+      backdrop-filter: blur(12px);
+    }
+
+    .photo-label strong {
+      color: var(--brown);
+    }
+
+    .photo-label span {
+      display: block;
+      color: #806757;
+      margin-top: 4px;
+      font-size: 14px;
+    }
+
+    .footer {
+      background: linear-gradient(180deg,#fffaf3,#fff8f0);
+      border-top: 1px solid rgba(234,223,206,0.6);
+      padding: 36px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+    }
+
+    .footer-title {
+      color: var(--brown);
+      font-size: 31px;
+      margin: 0;
+    }
+
+    .footer p:last-child {
+      color: #806757;
+      font-size: 14px;
+      margin: 6px 0 0;
+    }
+
+    .footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .visitor-badge {
+      margin-top: 8px;
+      display: inline-block;
+      background: rgba(84, 64, 40, 0.06);
+      color: var(--brown);
+      padding: 6px 10px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .icon {
+      width: 1.1em;
+      height: 1.1em;
+      display: inline-block;
+      vertical-align: -0.16em;
+    }
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 980px) {
+      .nav,
+      .header-actions {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-grid;
+        place-items: center;
+      }
+
+      .mobile-menu.open {
+        display: block;
+      }
+
+      .hero-grid,
+      .section-grid,
+      .gift-grid,
+      .rsvp-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .details-grid,
+      .photos {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .photo-card:nth-child(2),
+      .photo-card:nth-child(3) {
+        margin-top: 0;
+      }
+
+      .gallery-head {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .header-inner {
+        height: 70px;
+      }
+
+      .brand-title {
+        font-size: 20px;
+      }
+
+      .hero {
+        padding-top: 120px;
+      }
+
+      .hero-actions,
+      .footer-actions {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .countdown,
+      .mini-grid,
+      .details-grid,
+      .photos,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .invite-inner {
+        min-height: 430px;
+        padding: 28px;
+      }
+
+      .invite-title {
+        font-size: 42px;
+      }
+
+      .content-card,
+      .detail-card,
+      .gift-inner,
+      .form-card {
+        padding: 24px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+ </head>
+
+<body>
+  <a class="skip-link" href="#maincontent">Pular para o conteúdo</a>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Página inicial">
+        <div class="monogram" aria-hidden="true">R&V</div>
+        <div>
+          <p class="brand-title serif">Rodrigo & Vanessa</p>
+          <p class="brand-subtitle">Nosso casamento</p>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Menu principal">
+        <a href="#inicio">Início</a>
+        <a href="#historia">Nossa história</a>
+        <a href="#detalhes">Detalhes</a>
+        <a href="#presentes">Presentes</a>
+        <a href="#presenca">Presença</a>
+        <a href="#fotos">Fotos</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-secondary" href="https://www.querodecasamento.com.br/lista-de-casamento/rodrigo-van" target="_blank" rel="noreferrer">Lista de presentes</a>
+        <a class="btn btn-primary" href="https://www.querodecasamento.com.br/lista-de-casamento/rodrigo-van/rsvp/" target="_blank" rel="noreferrer">Confirmar presença</a>
+      </div>
+
+      <button class="menu-toggle" id="menuButton" aria-label="Abrir menu">☰</button>
+    </div>
+
+    <div class="container mobile-menu" id="mobileMenu">
+      <a href="#inicio">Início</a>
+      <a href="#historia">Nossa história</a>
+      <a href="#detalhes">Detalhes</a>
+      <a href="#presentes">Presentes</a>
+      <a href="#presenca">Presença</a>
+      <a href="#fotos">Fotos</a>
+      <a class="btn btn-primary" href="https://www.querodecasamento.com.br/lista-de-casamento/rodrigo-van/rsvp/" target="_blank" rel="noreferrer">Confirmar presença</a>
+    </div>
+  </header>
+
+  <main id="maincontent" role="main">
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="fade-up">
+          <div class="pill">✨ Save the date</div>
+          <h1 class="serif">Rodrigo <span>& Vanessa</span></h1>
+          <p class="hero-text">
+            Criamos este espaço para compartilhar cada detalhe do nosso grande dia com pessoas especiais.
+            Aqui vocês encontram data, horário, localização, lista de presentes e confirmação de presença.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://www.querodecasamento.com.br/lista-de-casamento/rodrigo-van/rsvp/" target="_blank" rel="noreferrer">Confirmar presença ↗</a>
+            <a class="btn btn-secondary" href="https://www.querodecasamento.com.br/lista-de-casamento/rodrigo-van" target="_blank" rel="noreferrer">Ver lista de presentes 🎁</a>
+          </div>
+
+          <div class="countdown" aria-label="Contagem regressiva">
+            <div class="count-item"><span class="count-value" id="days">0</span><div class="count-label">dias</div></div>
+            <div class="count-item"><span class="count-value" id="hours">0</span><div class="count-label">horas</div></div>
+            <div class="count-item"><span class="count-value" id="minutes">0</span><div class="count-label">min</div></div>
+            <div class="count-item"><span class="count-value" id="seconds">0</span><div class="count-label">seg</div></div>
+          </div>
+        </div>
+
+        <div class="invite-card fade-up">
+          <div class="invite-inner">
+            <div class="big-monogram serif" aria-hidden="true">R&V</div>
+            <p class="invite-label">Convite especial</p>
+            <h2 class="invite-title serif">Você é nosso convidado</h2>
+            <div class="divider"></div>
+            <p class="invite-text">
+              Sua presença tornará esse momento ainda mais inesquecível.
+              Esperamos você para celebrar o amor conosco.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="historia">
+      <div class="container section-grid">
+        <div class="fade-up">
+          <p class="section-kicker">Nossa história</p>
+          <h2 class="section-title serif">Uma nova fase começa aqui</h2>
+        </div>
+
+        <div class="content-card fade-up">
+          <p class="lead">
+            Cada caminho, cada conversa e cada sonho nos trouxe até este dia.
+            Agora queremos celebrar com vocês a construção da nossa família,
+            com alegria, carinho e muita gratidão.
+          </p>
+
+          <div class="mini-grid">
+            <div class="mini-card">
+              <div class="icon-box">♡</div>
+              <h3>Amor</h3>
+              <p>O motivo de tudo</p>
+            </div>
+            <div class="mini-card">
+              <div class="icon-box">👨‍👩‍👧‍👦</div>
+              <h3>Família</h3>
+              <p>Nossa base</p>
+            </div>
+            <div class="mini-card">
+              <div class="icon-box">📷</div>
+              <h3>Memórias</h3>
+              <p>Para guardar para sempre</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="detalhes" class="details-section">
+      <div class="container">
+        <div class="center fade-up">
+          <p class="section-kicker">Informações do evento</p>
+          <h2 class="section-title serif">Detalhes do grande dia</h2>
+        </div>
+
+        <div class="details-grid">
+          <div class="detail-card fade-up">
+            <div class="icon-box">📅</div>
+            <h3>Data</h3>
+            <strong>15 de Agosto de 2026</strong>
+            <p>Marque na agenda e venha celebrar conosco.</p>
+          </div>
+
+          <div class="detail-card fade-up">
+            <div class="icon-box">🕓</div>
+            <h3>Horário</h3>
+            <strong>16:00h</strong>
+            <p>Recomendamos chegar com alguns minutos de antecedência.</p>
+          </div>
+
+          <div class="detail-card fade-up">
+            <div class="icon-box">📍</div>
+            <h3>Localização</h3>
+            <strong>Local da cerimônia e recepção</strong>
+            <p>Adicione aqui o endereço completo do casamento.</p>
+          </div>
+        </div>
+
+        <div class="center-button fade-up">
+          <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=casamento%20Rodrigo%20Vanessa" target="_blank" rel="noreferrer">
+            Abrir localização 📍
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="presentes">
+      <div class="container gift-grid">
+        <div class="fade-up">
+          <p class="section-kicker">Lista de casamento</p>
+          <h2 class="section-title serif">Presentes com carinho</h2>
+          <p class="lead" style="margin-top: 24px;">
+            Para quem deseja nos presentear, criamos uma lista online com opções especiais.
+            O mais importante é ter você conosco, mas todo carinho será recebido com muito amor.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://www.querodecasamento.com.br/lista-de-casamento/rodrigo-van" target="_blank" rel="noreferrer">Acessar lista 🎁</a>
+            <button class="btn btn-secondary" id="copyGiftLink" type="button">Copiar link</button>
+          </div>
+        </div>
+
+        <div class="gift-panel fade-up">
+          <div class="gift-inner">
+            <div class="gift-head">
+              <div>
+                <p>Lista oficial</p>
+                <h3>Rodrigo & Vanessa</h3>
+              </div>
+              <div class="icon-box">🎁</div>
+            </div>
+
+            <div class="feature-list">
+              <div class="feature">✓ Presentes para casa</div>
+              <div class="feature">✓ Cotas especiais</div>
+              <div class="feature">✓ Mensagem personalizada</div>
+              <div class="feature">✓ Acesso rápido pelo celular</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="presenca" class="rsvp-section">
+      <div class="container rsvp-grid">
+        <div class="fade-up">
+          <p class="section-kicker" style="color: #e8c77d;">RSVP</p>
+          <h2 class="section-title serif">Confirme sua presença</h2>
+          <p class="lead" style="margin-top: 24px;">
+            Ajude-nos a organizar tudo com muito carinho. Você pode confirmar pelo botão oficial
+            ou enviar uma mensagem rápida pelo WhatsApp.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn" style="background:#e8c77d;color:#4a3428;" href="https://www.querodecasamento.com.br/lista-de-casamento/rodrigo-van/rsvp/" target="_blank" rel="noreferrer">
+              Confirmar no site oficial ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="form-card fade-up">
+          <div class="form-grid">
+            <label class="full">
+              <span>Seu nome</span>
+              <input id="guestName" type="text" placeholder="Digite seu nome" />
+            </label>
+
+            <label>
+              <span>Quantidade de pessoas</span>
+              <select id="guestCount">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Presença</span>
+              <select id="guestPresence">
+                <option>Sim, estarei presente</option>
+                <option>Não poderei comparecer</option>
+              </select>
+            </label>
+
+            <label class="full">
+              <span>Mensagem para os noivos</span>
+              <textarea id="guestMessage" placeholder="Deixe uma mensagem especial"></textarea>
+            </label>
+          </div>
+
+          <button class="btn btn-light" style="width:100%;margin-top:18px;" id="sendWhatsapp" type="button">
+            Enviar pelo WhatsApp 💬
+          </button>
+
+          <p class="form-note">
+            Este formulário envia uma mensagem rápida. Para controle oficial, use também o botão de confirmação.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="fotos" aria-labelledby="fotos-title">
+      <div class="container">
+        <div class="gallery-head fade-up">
+          <div>
+            <p class="section-kicker">Galeria</p>
+            <h2 id="fotos-title" class="section-title serif">Momentos do casal</h2>
+          </div>
+          <p>
+            Substitua os blocos abaixo pelas fotos de vocês. O layout já está pronto para deixar
+            o site com visual sofisticado no celular e computador.
+          </p>
+        </div>
+
+        <div class="photos">
+          <div class="photo-card fade-up" tabindex="0" aria-label="Foto 01: substituir imagem">
+            <img class="photo-img" src="https://picsum.photos/seed/wedding1/1200/900" alt="Foto do casal 01 — substitua pela sua imagem" loading="lazy" decoding="async" />
+            <div class="photo-label"><strong>Foto 01</strong><span>Adicionar imagem</span></div>
+          </div>
+
+          <div class="photo-card fade-up" tabindex="0" aria-label="Foto 02: substituir imagem">
+            <img class="photo-img" src="https://picsum.photos/seed/wedding2/1200/900" alt="Foto do casal 02 — substitua pela sua imagem" loading="lazy" decoding="async" />
+            <div class="photo-label"><strong>Foto 02</strong><span>Adicionar imagem</span></div>
+          </div>
+
+          <div class="photo-card fade-up" tabindex="0" aria-label="Foto 03: substituir imagem">
+            <img class="photo-img" src="https://picsum.photos/seed/wedding3/1200/900" alt="Foto do casal 03 — substitua pela sua imagem" loading="lazy" decoding="async" />
+            <div class="photo-label"><strong>Foto 03</strong><span>Adicionar imagem</span></div>
+          </div>
+
+          <div class="photo-card fade-up" tabindex="0" aria-label="Foto 04: substituir imagem">
+            <img class="photo-img" src="https://picsum.photos/seed/wedding4/1200/900" alt="Foto do casal 04 — substitua pela sua imagem" loading="lazy" decoding="async" />
+            <div class="photo-label"><strong>Foto 04</strong><span>Adicionar imagem</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title serif">Rodrigo & Vanessa</p>
+        <p>15 de Agosto de 2026 • 16:00h</p>
+        <p class="visitor-badge" aria-live="polite">Visitantes: <strong id="visitorCount">—</strong></p>
+      </div>
+      <div class="footer-actions">
+        <a class="btn btn-primary" href="https://www.querodecasamento.com.br/lista-de-casamento/rodrigo-van/rsvp/" target="_blank" rel="noreferrer">Confirmar presença</a>
+        <a class="btn btn-secondary" href="https://www.querodecasamento.com.br/lista-de-casamento/rodrigo-van" target="_blank" rel="noreferrer">Lista de presentes</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const WEDDING_DATE = "2026-08-15T16:00:00-03:00";
+    const GIFT_URL = "https://www.querodecasamento.com.br/lista-de-casamento/rodrigo-van";
+
+    document.title = "Rodrigo & Vanessa";
+
+    function updateCountdown() {
+      const target = new Date(WEDDING_DATE).getTime();
+      const now = Date.now();
+      const diff = Math.max(target - now, 0);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      document.getElementById("days").textContent = days;
+      document.getElementById("hours").textContent = hours;
+      document.getElementById("minutes").textContent = minutes;
+      document.getElementById("seconds").textContent = seconds;
+    }
+
+    function buildWhatsappMessage() {
+      const guestName = document.getElementById("guestName").value || "Não informado";
+      const guestCount = document.getElementById("guestCount").value;
+      const guestPresence = document.getElementById("guestPresence").value;
+      const guestMessage = document.getElementById("guestMessage").value || "Sem mensagem";
+
+      return `Olá! Quero confirmar minha presença no casamento de Rodrigo & Vanessa. Nome: ${guestName}. Quantidade de pessoas: ${guestCount}. Presença: ${guestPresence}. Mensagem: ${guestMessage}`;
+    }
+
+    function runSelfTests() {
+      console.assert(document.title === "Rodrigo & Vanessa", "O título da página deve ser Rodrigo & Vanessa");
+      console.assert(typeof updateCountdown === "function", "O contador deve existir");
+      console.assert(typeof buildWhatsappMessage === "function", "A função do WhatsApp deve existir");
+      console.assert(GIFT_URL.includes("querodecasamento.com.br"), "O link da lista de presentes deve ser válido");
+    }
+
+    document.getElementById("sendWhatsapp").addEventListener("click", function () {
+      const text = buildWhatsappMessage();
+      window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+    });
+
+    document.getElementById("copyGiftLink").addEventListener("click", async function () {
+      try {
+        await navigator.clipboard.writeText(GIFT_URL);
+        this.textContent = "Link copiado ✓";
+        setTimeout(() => {
+          this.textContent = "Copiar link";
+        }, 1800);
+      } catch (error) {
+        window.open(GIFT_URL, "_blank", "noopener,noreferrer");
+      }
+    });
+
+    document.getElementById("menuButton").addEventListener("click", function () {
+      const mobileMenu = document.getElementById("mobileMenu");
+      mobileMenu.classList.toggle("open");
+      this.textContent = mobileMenu.classList.contains("open") ? "×" : "☰";
+    });
+
+    document.querySelectorAll("#mobileMenu a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        document.getElementById("mobileMenu").classList.remove("open");
+        document.getElementById("menuButton").textContent = "☰";
+      });
+    });
+
+    const observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".fade-up").forEach(function (element) {
+      observer.observe(element);
+    });
+
+    function updateVisitorCount() {
+      try {
+        const namespace = 'rodrigo-vanessa-wedding';
+        const key = 'visitors';
+        fetch(`https://api.countapi.xyz/hit/${namespace}/${key}`)
+          .then(res => res.json())
+          .then(data => {
+            const v = data && typeof data.value === 'number' ? data.value : null;
+            const el = document.getElementById('visitorCount');
+            if (el) el.textContent = v !== null ? v.toLocaleString() : '—';
+          }).catch(() => {});
+      } catch (e) {}
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+    updateVisitorCount();
+    runSelfTests();
+  </script>
+</body>
+</html>

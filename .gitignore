@@ -1,0 +1,8 @@
+oracleJdk-26/
+site-rodrigo-vanessa-html-python.zip
+servidor.py
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
